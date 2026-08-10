@@ -1,1839 +1,599 @@
-<!DOCTYPE html>
-<html
-  lang="en"
->
+<!doctype html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RESET | It's All About People</title>
     <meta
-      charset="UTF-8"
+      name="description"
+      content="RESET - Mind Setting. A special system designed to discover your abilities and build an influential version of yourself and a high-performing, loyal team."
     />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-    <title>
-      RESET
-      -
-      It's
-      All
-      About
-      People
-    </title>
+    <link rel="icon" type="image/png" href="images/logo.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      rel="stylesheet"
-      href="css/style.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
     />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Header Navigation -->
-    <header
-      id="header"
-    >
-      <nav
-        class="navbar"
-      >
-        <div
-          class="container"
+    <!-- Loader -->
+    <div id="page-loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+    </div>
+
+    <!-- Custom cursor glow (decorative) -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="RESET Home">
+          <img
+            src="images/logo.png"
+            alt="RESET - It's all about people"
+            class="brand-logo"
+          />
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <ul>
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#story" class="nav-link">Story</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Programs</a></li>
+            <li><a href="#process" class="nav-link">Process</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-primary nav-cta">Start Reset</a>
+        </nav>
+
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
         >
-          <div
-            class="nav-wrapper"
-          >
-            <div
-              class="logo"
-            >
-              <img
-                src="./images/logo.jpeg"
-                alt="RESET Logo"
-              />
-            </div>
-            <ul
-              class="nav-menu"
-              id="navMenu"
-            >
-              <li>
-                <a
-                  href="#home"
-                  class="nav-link"
-                  data-en="Home"
-                  data-ar="الرئيسية"
-                  >Home</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#mission"
-                  class="nav-link"
-                  data-en="Mission"
-                  data-ar="مهمتنا"
-                  >Mission</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#impact"
-                  class="nav-link"
-                  data-en="Impact"
-                  data-ar="التأثير"
-                  >Impact</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#solutions"
-                  class="nav-link"
-                  data-en="Solutions"
-                  data-ar="الحلول"
-                  >Solutions</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#challenges"
-                  class="nav-link"
-                  data-en="Challenges"
-                  data-ar="التحديات"
-                  >Challenges</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#bootcamp"
-                  class="nav-link"
-                  data-en="Bootcamp"
-                  data-ar="المعسكر"
-                  >Bootcamp</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#contact"
-                  class="nav-link"
-                  data-en="Contact"
-                  data-ar="اتصل بنا"
-                  >Contact</a
-                >
-              </li>
-            </ul>
-            <div
-              class="nav-controls"
-            >
-              <button
-                class="lang-toggle"
-                id="langToggle"
-                aria-label="Switch Language"
-              >
-                <span
-                  class="lang-text"
-                  >AR</span
-                >
-              </button>
-              <button
-                class="mobile-toggle"
-                id="mobileToggle"
-                aria-label="Toggle Menu"
-              >
-                <span></span>
-                <span></span>
-                <span></span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </nav>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
 
-    <!-- Hero Section -->
-    <section
-      id="home"
-      class="hero-section"
-    >
-      <div
-        class="hero-overlay"
-      ></div>
-      <div
-        class="container"
-      >
-        <div
-          class="hero-content"
-        >
-          <div
-            class="hero-logo"
-          >
-            <img
-              src="./images/logo.jpeg"
-              alt="RESET"
-            />
-          </div>
-          <h1
-            class="hero-title"
-            data-en="IT'S ALL ABOUT PEOPLE"
-            data-ar="كل شيء يتعلق بالأشخاص"
-          >
-            IT'S
-            ALL
-            ABOUT
-            PEOPLE
+    <main id="home">
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="hero">
+        <div class="hero-bg">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="grid-overlay"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <p class="eyebrow reveal-up"><span class="dot"></span>MIND SETTING</p>
+          <h1 class="hero-title reveal-up" data-delay="1">
+            It's all about <span class="text-gradient">people.</span>
           </h1>
-          <p
-            class="hero-subtitle"
-            data-en="Transforming behaviors, mindsets, and culture to match business goals"
-            data-ar="تحويل السلوك والعقلية والثقافة لتتناسب مع أهداف العمل"
-          >
-            Transforming
-            behaviors,
-            mindsets,
-            and
-            culture
-            to
-            match
-            business
-            goals
+          <p class="hero-quote reveal-up" data-delay="2">
+            "Special system designed to discover your abilities, reflecting the
+            impact of being well aware of how your mind determines your future —
+            building an influential version of yourself and a long-lasting,
+            high-performing team."
           </p>
-          <div
-            class="hero-buttons"
-          >
-            <a
-              href="#contact"
-              class="btn btn-primary"
-              data-en="Get Started"
-              data-ar="ابدأ الآن"
-              >Get
-              Started</a
-            >
-            <a
-              href="#mission"
-              class="btn btn-secondary"
-              data-en="Learn More"
-              data-ar="اعرف المزيد"
-              >Learn
-              More</a
+          <div class="hero-actions reveal-up" data-delay="3">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Start Reset <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#story" class="btn btn-outline btn-lg"
+              >Discover the Story</a
             >
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Mission Section -->
-    <section
-      id="mission"
-      class="mission-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="Our Mission"
-          data-ar="مهمتنا"
-        >
-          Our
-          Mission
-        </h2>
-        <div
-          class="mission-content"
-        >
-          <div
-            class="mission-card"
-          >
-            <div
-              class="mission-icon"
-            >
-              <i
-                class="fas fa-bullseye"
-              ></i>
-            </div>
-            <p
-              class="mission-text"
-              data-en="RESET started with a mission to empower individuals and organizations, committed to providing top-tier training solutions that enhance skills, build leadership, and drive success."
-              data-ar="بدأت RESET برسالة لتمكين الأفراد والمؤسسات، ملتزمين بتوفير حلول تدريبية من الطراز الأول تعزز المهارات، وتبني القيادة، وتحقق النجاح."
-            >
-              RESET
-              started
-              with
-              a
-              <strong
-                >mission</strong
-              >
-              to
-              empower
-              individuals
-              and
-              organizations,
-              committed
-              to
-              providing
-              top-tier
-              training
-              solutions
-              that
-              enhance
-              skills,
-              build
-              leadership,
-              and
-              drive
-              success.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+        <a href="#story" class="scroll-cue" aria-label="Scroll down">
+          <span></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </section>
 
-    <!-- Impact Section -->
-    <section
-      id="impact"
-      class="impact-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="Our Impact"
-          data-ar="تأثيرنا"
-        >
-          Our
-          Impact
-        </h2>
-        <div
-          class="impact-content"
-        >
-          <div
-            class="impact-text"
-          >
-            <p
-              data-en="Our innovative programs are designed to meet the evolving needs of today's competitive landscape."
-              data-ar="برامجنا المبتكرة مصممة لتلبية الاحتياجات المتطورة للمشهد التنافسي اليوم."
-            >
-              Our
-              <strong
-                >innovative</strong
-              >
-              programs
-              are
-              designed
-              to
-              meet
-              the
-              evolving
-              needs
-              of
-              today's
-              competitive
-              landscape.
-            </p>
-            <p
-              data-en="Backed by a diverse team of expert coaches and trainers, we bring a global perspective to delivering impactful and customized learning solutions."
-              data-ar="مدعومين بفريق متنوع من المدربين والمدربين الخبراء، نقدم منظورًا عالميًا لتقديم حلول تعليمية مؤثرة ومخصصة."
-            >
-              <strong
-                >Backed
-                by
-                a
-                diverse
-                team
-                of
-                expert
-                coaches
-                and
-                trainers</strong
-              >,
-              we
-              bring
-              a
-              global
-              perspective
-              to
-              delivering
-              impactful
-              and
-              customized
-              learning
-              solutions.
-            </p>
-          </div>
-          <div
-            class="impact-image"
-          >
-            <img
-              src="./images/logo.jpeg"
-              alt="RESET Impact"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Introduction Section -->
-    <section
-      id="introduction"
-      class="intro-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="Introduction"
-          data-ar="مقدمة"
-        >
-          Introduction
-        </h2>
-        <div
-          class="intro-cards"
-        >
-          <div
-            class="intro-card"
-          >
-            <div
-              class="intro-icon"
-            >
-              <i
-                class="fas fa-exclamation-triangle"
-              ></i>
-            </div>
-            <p
-              data-en="Companies often face employee behavioral and mindset issues."
-              data-ar="غالبًا ما تواجه الشركات مشكلات سلوكية وذهنية للموظفين."
-            >
-              Companies
-              often
-              face
-              employee
-              behavioral
-              and
-              mindset
-              issues.
-            </p>
-          </div>
-          <div
-            class="intro-card"
-          >
-            <div
-              class="intro-icon"
-            >
-              <i
-                class="fas fa-rocket"
-              ></i>
-            </div>
-            <p
-              data-en="Our Bootcamp is designed to transform attitudes, boost productivity, and align employees with company vision."
-              data-ar="تم تصميم معسكرنا التدريبي لتحويل المواقف وتعزيز الإنتاجية ومواءمة الموظفين مع رؤية الشركة."
-            >
-              Our
-              Bootcamp
-              is
-              designed
-              to
-              transform
-              attitudes,
-              boost
-              productivity,
-              and
-              align
-              employees
-              with
-              company
-              vision.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Solutions Section -->
-    <section
-      id="solutions"
-      class="solutions-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="BootCamp Solutions"
-          data-ar="حلول المعسكر التدريبي"
-        >
-          BootCamp
-          Solutions
-        </h2>
-        <div
-          class="solutions-intro"
-        >
-          <p
-            data-en="Our Bootcamp is not about training skills only; it's about transforming behavior, mindset, and culture to match business goals."
-            data-ar="معسكرنا التدريبي لا يتعلق فقط بتدريب المهارات؛ بل يتعلق بتحويل السلوك والعقلية والثقافة لتتناسب مع أهداف العمل."
-          >
-            <i
-              class="fas fa-check-circle"
-            ></i>
-            Our
-            Bootcamp
-            is
-            not
-            about
-            training
-            skills
-            only;<br />
-            <i
-              class="fas fa-check-circle"
-            ></i>
-            it's
-            about
-            transforming
-            behavior,
-            mindset,
-            and
-            culture<br />
-            <i
-              class="fas fa-check-circle"
-            ></i>
-            to
-            match
-            business
-            goals.
+      <!-- ================= STORY BEHIND ================= -->
+      <section class="story" id="story">
+        <div class="container">
+          <p class="section-tag reveal-up">THE STORY BEHIND</p>
+          <h2 class="section-title reveal-up">
+            From where we were, to
+            <span class="text-gradient">who we become.</span>
+          </h2>
+          <p class="section-sub reveal-up">
+            Every transformation begins with an honest reset. This is the shift
+            RESET creates — inside people, teams and organizations.
           </p>
-        </div>
-        <div
-          class="solutions-grid"
-        >
-          <div
-            class="solution-card"
-          >
-            <div
-              class="solution-icon"
-            >
-              <i
-                class="fas fa-seedling"
-              ></i>
-            </div>
-            <h3
-              data-en="Behavioral Transformation"
-              data-ar="التحول السلوكي"
-            >
-              Behavioral
-              Transformation
-            </h3>
-            <p
-              data-en="Not just skills"
-              data-ar="ليس فقط المهارات"
-            >
-              Not
-              just
-              skills
-            </p>
-          </div>
-          <div
-            class="solution-card"
-          >
-            <div
-              class="solution-icon"
-            >
-              <i
-                class="fas fa-users"
-              ></i>
-            </div>
-            <h3
-              data-en="Team Culture Alignment"
-              data-ar="توافق ثقافة الفريق"
-            >
-              Team
-              Culture
-              Alignment
-            </h3>
-            <p
-              data-en="Stronger collaboration"
-              data-ar="تعاون أقوى"
-            >
-              Stronger
-              collaboration
-            </p>
-          </div>
-          <div
-            class="solution-card"
-          >
-            <div
-              class="solution-icon"
-            >
-              <i
-                class="fas fa-chart-line"
-              ></i>
-            </div>
-            <h3
-              data-en="Measurable Impact"
-              data-ar="تأثير قابل للقياس"
-            >
-              Measurable
-              Impact
-            </h3>
-            <p
-              data-en="On Business KPIs"
-              data-ar="على مؤشرات الأداء الرئيسية"
-            >
-              On
-              Business
-              KPIs
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Challenges Section -->
-    <section
-      id="challenges"
-      class="challenges-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="Common Employee Behavioral Challenges"
-          data-ar="التحديات السلوكية الشائعة للموظفين"
-        >
-          Common
-          Employee
-          Behavioral
-          Challenges
-        </h2>
-        <p
-          class="section-subtitle"
-          data-en="And How Our Bootcamp Solves Them"
-          data-ar="وكيف يحلها معسكرنا التدريبي"
-        >
-          And
-          How
-          Our
-          Bootcamp
-          Solves
-          Them
-        </p>
-
-        <div
-          class="challenges-grid"
-        >
-          <!-- Challenge 1 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-clock"
-                ></i>
+          <div class="story-grid">
+            <div class="story-card story-before reveal-up">
+              <div class="story-card-head">
+                <span class="story-badge badge-before">BEFORE</span>
+                <h3>Fixed Mindset</h3>
               </div>
-              <h3
-                data-en="Lack of Commitment & Discipline"
-                data-ar="نقص الالتزام والانضباط"
-              >
-                Lack
-                of
-                Commitment
-                &
-                Discipline
-              </h3>
+              <ul class="story-list">
+                <li><i class="fa-solid fa-xmark"></i> Weak problem-solving</li>
+                <li><i class="fa-solid fa-xmark"></i> No loyalty</li>
+                <li>
+                  <i class="fa-solid fa-xmark"></i> Low leadership potential
+                </li>
+                <li>
+                  <i class="fa-solid fa-xmark"></i> Limited growth mindset
+                </li>
+                <li><i class="fa-solid fa-xmark"></i> Low ownership</li>
+              </ul>
             </div>
-            <p
-              class="challenge-description"
-              data-en="Missed deadlines, delays, poor punctuality."
-              data-ar="المواعيد النهائية الفائتة والتأخير وضعف الالتزام بالمواعيد."
-            >
-              Missed
-              deadlines,
-              delays,
-              poor
-              punctuality.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Reduced productivity, frustration in teams."
-                data-ar="انخفاض الإنتاجية والإحباط في الفرق."
-                >Reduced
-                productivity,
-                frustration
-                in
-                teams.</span
-              >
-            </div>
-          </div>
 
-          <!-- Challenge 2 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-handshake"
-                ></i>
+            <div class="story-arrow reveal-up">
+              <div class="story-arrow-circle">
+                <i class="fa-solid fa-rotate"></i>
               </div>
-              <h3
-                data-en="Weak Teamwork"
-                data-ar="ضعف العمل الجماعي"
-              >
-                Weak
-                Teamwork
-              </h3>
+              <span>RESET</span>
             </div>
-            <p
-              class="challenge-description"
-              data-en="Employees working in silos, lack of collaboration."
-              data-ar="الموظفون يعملون في صوامع ونقص التعاون."
-            >
-              Employees
-              working
-              in
-              silos,
-              lack
-              of
-              collaboration.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Conflicts, duplicated work."
-                data-ar="الصراعات والعمل المكرر."
-                >Conflicts,
-                duplicated
-                work.</span
-              >
-            </div>
-          </div>
 
-          <!-- Challenge 3 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-ban"
-                ></i>
+            <div class="story-card story-after reveal-up">
+              <div class="story-card-head">
+                <span class="story-badge badge-after">AFTER</span>
+                <h3>Conscious Mindset</h3>
               </div>
-              <h3
-                data-en="Resistance to Change"
-                data-ar="مقاومة التغيير"
-              >
-                Resistance
-                to
-                Change
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Employees resist new systems/processes."
-              data-ar="الموظفون يقاومون الأنظمة / العمليات الجديدة."
-            >
-              Employees
-              resist
-              new
-              systems/processes.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Slow growth, stagnation, lost opportunities."
-                data-ar="نمو بطيء وركود وفرص ضائعة."
-                >Slow
-                growth,
-                stagnation,
-                lost
-                opportunities.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 4 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-battery-quarter"
-                ></i>
-              </div>
-              <h3
-                data-en="Low Motivation & Disengagement"
-                data-ar="انخفاض الحافز وعدم المشاركة"
-              >
-                Low
-                Motivation
-                &
-                Disengagement
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Just here for the paycheck mentality."
-              data-ar="عقلية 'فقط هنا من أجل الراتب'."
-            >
-              "Just
-              here
-              for
-              the
-              paycheck"
-              mentality.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="High turnover, poor ownership."
-                data-ar="دوران عالي وملكية ضعيفة."
-                >High
-                turnover,
-                poor
-                ownership.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 5 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-comments"
-                ></i>
-              </div>
-              <h3
-                data-en="Poor Communication Skills"
-                data-ar="مهارات التواصل الضعيفة"
-              >
-                Poor
-                Communication
-                Skills
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Misunderstandings, unclear messages, weak feedback."
-              data-ar="سوء الفهم والرسائل غير الواضحة والملاحظات الضعيفة."
-            >
-              Misunderstandings,
-              unclear
-              messages,
-              weak
-              feedback.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Errors, conflicts, wasted time."
-                data-ar="الأخطاء والصراعات والوقت الضائع."
-                >Errors,
-                conflicts,
-                wasted
-                time.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 6 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-user-times"
-                ></i>
-              </div>
-              <h3
-                data-en="Avoiding Responsibility"
-                data-ar="تجنب المسؤولية"
-              >
-                Avoiding
-                Responsibility
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Blaming others, avoiding ownership."
-              data-ar="لوم الآخرين وتجنب الملكية."
-            >
-              Blaming
-              others,
-              avoiding
-              ownership.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Blame culture, repeated mistakes."
-                data-ar="ثقافة اللوم والأخطاء المتكررة."
-                >Blame
-                culture,
-                repeated
-                mistakes.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 7 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-shield-alt"
-                ></i>
-              </div>
-              <h3
-                data-en="Defensive Mindset"
-                data-ar="العقلية الدفاعية"
-              >
-                Defensive
-                Mindset
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Taking feedback personally, resisting improvement."
-              data-ar="أخذ الملاحظات بشكل شخصي ومقاومة التحسين."
-            >
-              Taking
-              feedback
-              personally,
-              resisting
-              improvement.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Slow personal growth, weak adaptability."
-                data-ar="نمو شخصي بطيء وقدرة ضعيفة على التكيف."
-                >Slow
-                personal
-                growth,
-                weak
-                adaptability.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 8 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-brain"
-                ></i>
-              </div>
-              <h3
-                data-en="Mixing Personal Issues with Work"
-                data-ar="خلط القضايا الشخصية مع العمل"
-              >
-                Mixing
-                Personal
-                Issues
-                with
-                Work
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Stress carried into work."
-              data-ar="الإجهاد ينتقل إلى العمل."
-            >
-              Stress
-              carried
-              into
-              work.
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Reduced focus, conflicts, performance drops."
-                data-ar="تقليل التركيز والصراعات وانخفاض الأداء."
-                >Reduced
-                focus,
-                conflicts,
-                performance
-                drops.</span
-              >
-            </div>
-          </div>
-
-          <!-- Challenge 9 -->
-          <div
-            class="challenge-card"
-          >
-            <div
-              class="challenge-header"
-            >
-              <div
-                class="challenge-icon"
-              >
-                <i
-                  class="fas fa-lightbulb"
-                ></i>
-              </div>
-              <h3
-                data-en="Limited Creativity & Innovation"
-                data-ar="إبداع وابتكار محدود"
-              >
-                Limited
-                Creativity
-                &
-                Innovation
-              </h3>
-            </div>
-            <p
-              class="challenge-description"
-              data-en="Sticking to routines, 'we've always done it this way.'"
-              data-ar="الالتزام بالروتين، 'لقد فعلنا ذلك دائمًا بهذه الطريقة.'"
-            >
-              Sticking
-              to
-              routines,
-              'we've
-              always
-              done
-              it
-              this
-              way.'
-            </p>
-            <div
-              class="challenge-impact"
-            >
-              <strong
-                data-en="Impact:"
-                data-ar="التأثير:"
-                >Impact:</strong
-              >
-              <span
-                data-en="Weak problem-solving, lack of innovation."
-                data-ar="حل ضعيف للمشكلات ونقص الابتكار."
-                >Weak
-                problem-solving,
-                lack
-                of
-                innovation.</span
-              >
+              <ul class="story-list">
+                <li><i class="fa-solid fa-check"></i> Conscious mindset</li>
+                <li><i class="fa-solid fa-check"></i> High performance</li>
+                <li><i class="fa-solid fa-check"></i> Loyalty</li>
+                <li><i class="fa-solid fa-check"></i> Leadership potential</li>
+                <li><i class="fa-solid fa-check"></i> Consistency</li>
+              </ul>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Bootcamp Section -->
-    <section
-      id="bootcamp"
-      class="bootcamp-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="BootCamp Edge"
-          data-ar="ميزة المعسكر التدريبي"
-        >
-          BootCamp
-          Edge
-        </h2>
-
-        <div
-          class="bootcamp-content"
-        >
-          <div
-            class="bootcamp-feature"
-          >
-            <div
-              class="bootcamp-icon"
-            >
-              <i
-                class="fas fa-mountain"
-              ></i>
+      <!-- ================= ABOUT ================= -->
+      <section class="about" id="about">
+        <div class="container about-inner">
+          <div class="about-media reveal-left">
+            <div class="about-media-frame">
+              <img src="images/logo.png" alt="RESET Logo" class="about-logo" />
             </div>
-            <div
-              class="bootcamp-text"
-            >
-              <p
-                data-en="Our bootcamp is intentionally designed to take place in private outdoor locations, away from the daily noise."
-                data-ar="تم تصميم معسكرنا التدريبي بشكل متعمد ليتم في مواقع خارجية خاصة، بعيدًا عن الضجيج اليومي."
-              >
-                Our
-                bootcamp
-                is
-                intentionally
-                designed
-                to
-                take
-                place
-                in
-                private
-                outdoor
-                locations,
-                <strong
-                  >away
-                  from
-                  the
-                  daily
-                  noise</strong
-                >.
+            <div class="about-shape"></div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <p class="section-tag">ABOUT RESET</p>
+            <h2 class="section-title">A simple idea that became a movement.</h2>
+            <p class="about-text">
+              It all starts with a simple idea. Our journey didn't start as a
+              company — it started as a shared decision.
+            </p>
+            <p class="about-text">
+              Our founders came from varied backgrounds, but they shared one
+              thing: a passion and dedication for creating a positive, lasting
+              impact on our community. That shared decision grew into RESET — a
+              system built to help people rediscover their abilities and reshape
+              the way they think, lead and grow.
+            </p>
+
+            <div class="about-values">
+              <div class="value-pill">
+                <i class="fa-solid fa-compass"></i> Purpose Driven
+              </div>
+              <div class="value-pill">
+                <i class="fa-solid fa-people-group"></i> People First
+              </div>
+              <div class="value-pill">
+                <i class="fa-solid fa-chart-line"></i> High Performance
+              </div>
+              <div class="value-pill">
+                <i class="fa-solid fa-seedling"></i> Growth Mindset
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES / PROGRAMS ================= -->
+      <section class="services" id="services">
+        <div class="container">
+          <p class="section-tag reveal-up center">WHAT WE DO</p>
+          <h2 class="section-title reveal-up center">
+            Programs that Reset your mindset.
+          </h2>
+          <p class="section-sub reveal-up center">
+            Hands-on programs designed to build self-awareness, leadership
+            potential and high-performing teams.
+          </p>
+
+          <div class="services-grid">
+            <article class="service-card reveal-up">
+              <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>Mind Setting</h3>
+              <p>
+                Discover the beliefs and patterns shaping your decisions, and
+                learn how to reset them for a stronger, more influential version
+                of yourself.
+              </p>
+            </article>
+
+            <article class="service-card reveal-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-people-arrows"></i>
+              </div>
+              <h3>Leadership Development</h3>
+              <p>
+                Build leadership potential from the ground up — ownership,
+                decision-making and the consistency real leaders are made of.
+              </p>
+            </article>
+
+            <article class="service-card reveal-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-users-rectangle"></i>
+              </div>
+              <h3>Team Building</h3>
+              <p>
+                Turn a group of individuals into a loyal, long-lasting,
+                high-performing team aligned around one shared vision.
+              </p>
+            </article>
+
+            <article class="service-card reveal-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <h3>Corporate Workshops</h3>
+              <p>
+                Interactive, on-site workshops tailored to your organization's
+                culture, challenges and growth goals.
+              </p>
+            </article>
+
+            <article class="service-card reveal-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <h3>One-on-One Coaching</h3>
+              <p>
+                Personal coaching sessions to help individuals uncover their
+                abilities and build clarity around their future.
+              </p>
+            </article>
+
+            <article class="service-card reveal-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+              </div>
+              <h3>Growth Mindset Bootcamp</h3>
+              <p>
+                An immersive experience to break limited thinking and install
+                consistency, ownership and a growth mindset.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROCESS ================= -->
+      <section class="process" id="process">
+        <div class="container">
+          <p class="section-tag reveal-up center">HOW IT WORKS</p>
+          <h2 class="section-title reveal-up center">
+            Your journey to a <span class="text-gradient">Reset.</span>
+          </h2>
+
+          <div class="process-track">
+            <div class="process-step reveal-up">
+              <span class="process-num">01</span>
+              <h3>Discover</h3>
+              <p>
+                We assess your current mindset, challenges and goals —
+                individually or as a team.
               </p>
             </div>
-          </div>
-
-          <div
-            class="bootcamp-feature"
-          >
-            <div
-              class="bootcamp-icon"
-            >
-              <i
-                class="fas fa-brain"
-              ></i>
-            </div>
-            <div
-              class="bootcamp-text"
-            >
-              <p
-                data-en="This setting allows participants to disconnect, reflect, and fully engage in the learning experience without external pressures."
-                data-ar="يتيح هذا الإعداد للمشاركين الانفصال والتفكير والمشاركة الكاملة في تجربة التعلم دون ضغوط خارجية."
-              >
-                This
-                setting
-                allows
-                participants
-                to
-                <strong
-                  >disconnect,
-                  reflect,
-                  and
-                  fully
-                  engage</strong
-                >
-                in
-                the
-                learning
-                experience
-                without
-                external
-                pressures.
+            <div class="process-step reveal-up">
+              <span class="process-num">02</span>
+              <h3>Design</h3>
+              <p>
+                We craft a tailored program that fits your context: mindset,
+                leadership or team-focused.
               </p>
             </div>
-          </div>
-
-          <div
-            class="bootcamp-feature"
-          >
-            <div
-              class="bootcamp-icon"
-            >
-              <i
-                class="fas fa-trophy"
-              ></i>
+            <div class="process-step reveal-up">
+              <span class="process-num">03</span>
+              <h3>Reset</h3>
+              <p>
+                Immersive sessions that challenge old patterns and install a
+                conscious, high-performance mindset.
+              </p>
             </div>
-            <div
-              class="bootcamp-text"
-            >
-              <p
-                data-en="By removing distractions, participants can develop a deeper understanding of leadership, decision making, and ethical behavior practices, setting the foundation for long term success."
-                data-ar="من خلال إزالة الانحرافات، يمكن للمشاركين تطوير فهم أعمق للقيادة واتخاذ القرارات وممارسات السلوك الأخلاقي، مما يضع الأساس للنجاح على المدى الطويل."
-              >
-                By
-                removing
-                distractions,
-                participants
-                can
-                develop
-                a
-                <strong
-                  >deeper
-                  understanding</strong
-                >
-                of
-                leadership,
-                decision
-                making,
-                and
-                ethical
-                behavior
-                practices,
-                setting
-                the
-                foundation
-                for
-                long
-                term
-                success.
+            <div class="process-step reveal-up">
+              <span class="process-num">04</span>
+              <h3>Sustain</h3>
+              <p>
+                Follow-up and consistency tools so the transformation becomes a
+                long-lasting way of being.
               </p>
             </div>
           </div>
         </div>
+      </section>
 
-        <div
-          class="bootcamp-for"
-        >
-          <h3
-            data-en="BootCamp is for those that:"
-            data-ar="المعسكر التدريبي لأولئك الذين:"
-          >
-            BootCamp
-            is
-            for
-            those
-            that:
-          </h3>
-          <ul
-            class="bootcamp-list"
-          >
-            <li
-              data-en="Seek to be a pioneer in their field and help others."
-              data-ar="يسعون ليكونوا رواد في مجالهم ومساعدة الآخرين."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Seek
-              to
-              be
-              a
-              pioneer
-              in
-              their
-              field
-              and
-              help
-              others.
-            </li>
-            <li
-              data-en="Are not afraid to try new experiences."
-              data-ar="لا يخافون من تجربة تجارب جديدة."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Are
-              not
-              afraid
-              to
-              try
-              new
-              experiences.
-            </li>
-            <li
-              data-en="Desire to tap into their true potential."
-              data-ar="يرغبون في الاستفادة من إمكاناتهم الحقيقية."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Desire
-              to
-              tap
-              into
-              their
-              true
-              potential.
-            </li>
-            <li
-              data-en="Are willing to push their limits to the maximum."
-              data-ar="على استعداد لدفع حدودهم إلى أقصى حد."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Are
-              willing
-              to
-              push
-              their
-              limits
-              to
-              the
-              maximum.
-            </li>
-            <li
-              data-en="Are ready to challenge and change their beliefs."
-              data-ar="مستعدون لتحدي وتغيير معتقداتهم."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Are
-              ready
-              to
-              challenge
-              and
-              change
-              their
-              beliefs.
-            </li>
-            <li
-              data-en="Prioritize raised awareness and becoming part of an elite community."
-              data-ar="إعطاء الأولوية لزيادة الوعي وأن تصبح جزءًا من مجتمع النخبة."
-            >
-              <i
-                class="fas fa-check"
-              ></i>
-              Prioritize
-              raised
-              awareness
-              and
-              becoming
-              part
-              of
-              an
-              elite
-              community.
-            </li>
-          </ul>
+      <!-- ================= WHY RESET / VALUES ================= -->
+      <section class="why" id="why">
+        <div class="container why-inner">
+          <div class="why-content reveal-left">
+            <p class="section-tag">WHY RESET</p>
+            <h2 class="section-title">
+              Because it's <span class="text-gradient">all about people.</span>
+            </h2>
+            <p class="section-sub">
+              We don't just train — we reset the way people think, lead and
+              connect. Every program is built around one belief: real, lasting
+              change starts from within.
+            </p>
+
+            <div class="why-list">
+              <div class="why-item">
+                <i class="fa-solid fa-shield-heart"></i>
+                <div>
+                  <h4>People-Centered Approach</h4>
+                  <p>
+                    Every program is designed around real human behavior, not
+                    generic templates.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <i class="fa-solid fa-fire"></i>
+                <div>
+                  <h4>High-Performance Focus</h4>
+                  <p>
+                    We aim for measurable shifts in performance, ownership and
+                    consistency.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <i class="fa-solid fa-infinity"></i>
+                <div>
+                  <h4>Long-Lasting Impact</h4>
+                  <p>
+                    Built for sustainable change, not a one-time motivational
+                    spark.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-visual reveal-right">
+            <div class="why-orb">
+              <i class="fa-solid fa-rotate"></i>
+            </div>
+            <div class="why-ring ring-1"></div>
+            <div class="why-ring ring-2"></div>
+          </div>
         </div>
+      </section>
 
-        <div
-          class="bootcamp-program"
-        >
-          <h3
-            data-en="Empty Your Cup - 48 Hour Program"
-            data-ar="أفرغ كأسك - برنامج 48 ساعة"
-          >
-            Empty
-            Your
-            Cup
-            -
-            48
-            Hour
-            Program
-          </h3>
-          <p
-            data-en="An intensive, immersive training experience designed to challenge traditional thinking patterns and behaviors through experiential learning activities."
-            data-ar="تجربة تدريبية مكثفة وغامرة مصممة لتحدي أنماط التفكير والسلوك التقليدية من خلال أنشطة التعلم التجريبي."
-          >
-            An
-            intensive,
-            immersive
-            training
-            experience
-            designed
-            to
-            challenge
-            traditional
-            thinking
-            patterns
-            and
-            behaviors
-            through
-            experiential
-            learning
-            activities.
+      <!-- ================= CTA BANNER ================= -->
+      <section class="cta-banner">
+        <div class="container cta-inner reveal-up">
+          <h2>Ready to Reset your mindset?</h2>
+          <p>Let's talk about how RESET can help you or your team grow.</p>
+          <a href="#contact" class="btn btn-primary btn-lg"
+            >Get In Touch <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <p class="section-tag reveal-up center">GET IN TOUCH</p>
+          <h2 class="section-title reveal-up center">
+            Let's start your <span class="text-gradient">Reset.</span>
+          </h2>
+          <p class="section-sub reveal-up center">
+            Have a question or want to bring RESET to your organization? Send us
+            a message.
           </p>
 
-          <div
-            class="program-objectives"
-          >
-            <h4
-              data-en="Program Objectives:"
-              data-ar="أهداف البرنامج:"
-            >
-              Program
-              Objectives:
-            </h4>
-            <ul>
-              <li
-                data-en="Transform mindset from individual to collective, from fixed to growth"
-                data-ar="تحويل العقلية من الفردية إلى الجماعية، ومن الثابتة إلى النمو"
-              >
-                <i
-                  class="fas fa-arrow-right"
-                ></i>
-                Transform
-                mindset
-                from
-                individual
-                to
-                collective,
-                from
-                fixed
-                to
-                growth
-              </li>
-              <li
-                data-en="Enhance teamwork and effective communication skills"
-                data-ar="تعزيز مهارات العمل الجماعي والتواصل الفعال"
-              >
-                <i
-                  class="fas fa-arrow-right"
-                ></i>
-                Enhance
-                teamwork
-                and
-                effective
-                communication
-                skills
-              </li>
-              <li
-                data-en="Build confidence in leadership and adaptability"
-                data-ar="بناء الثقة في القيادة والقدرة على التكيف"
-              >
-                <i
-                  class="fas fa-arrow-right"
-                ></i>
-                Build
-                confidence
-                in
-                leadership
-                and
-                adaptability
-              </li>
-              <li
-                data-en="Overcome fears and self-imposed limitations"
-                data-ar="التغلب على المخاوف والقيود المفروضة ذاتيًا"
-              >
-                <i
-                  class="fas fa-arrow-right"
-                ></i>
-                Overcome
-                fears
-                and
-                self-imposed
-                limitations
-              </li>
-              <li
-                data-en="Develop self-awareness and control internal dialogue"
-                data-ar="تطوير الوعي الذاتي والتحكم في الحوار الداخلي"
-              >
-                <i
-                  class="fas fa-arrow-right"
-                ></i>
-                Develop
-                self-awareness
-                and
-                control
-                internal
-                dialogue
-              </li>
-            </ul>
+          <div class="contact-grid">
+            <div class="contact-info reveal-left">
+              <a href="mailto:Info@reset-eg.com" class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4>Email us</h4>
+                  <span>Info@reset-eg.com</span>
+                </div>
+              </a>
+
+              <div class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4>Based in</h4>
+                  <span>Egypt</span>
+                </div>
+              </div>
+
+              <div class="social-block">
+                <h4>Follow RESET</h4>
+                <div class="social-links">
+                  <a
+                    href="https://www.instagram.com/reset.egy?igsh=eHZydzl5aHBndHp2"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Instagram"
+                    class="social-btn"
+                    ><i class="fa-brands fa-instagram"></i
+                  ></a>
+                  <a
+                    href="https://www.linkedin.com/company/resetbootcamp/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="LinkedIn"
+                    class="social-btn"
+                    ><i class="fa-brands fa-linkedin-in"></i
+                  ></a>
+                  <a
+                    href="https://www.facebook.com/share/1HjRJx9cQn/?mibextid=wwXIfr"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Facebook"
+                    class="social-btn"
+                    ><i class="fa-brands fa-facebook-f"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <form id="contactForm" class="contact-form reveal-right" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@email.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+20 1xx xxx xxxx"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="How can we help?"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us about your goals..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-submit">
+                <span class="btn-text">Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Contact Section -->
-    <section
-      id="contact"
-      class="contact-section"
-    >
-      <div
-        class="container"
-      >
-        <h2
-          class="section-title"
-          data-en="Get In Touch"
-          data-ar="تواصل معنا"
-        >
-          Get
-          In
-          Touch
-        </h2>
-        <p
-          class="section-subtitle"
-          data-en="Ready to transform your team? Contact us today!"
-          data-ar="هل أنت مستعد لتحويل فريقك؟ اتصل بنا اليوم!"
-        >
-          Ready
-          to
-          transform
-          your
-          team?
-          Contact
-          us
-          today!
-        </p>
-
-        <div
-          class="contact-content"
-        >
-          <div
-            class="contact-info"
-          >
-            <div
-              class="contact-item"
-            >
-              <div
-                class="contact-icon"
-              >
-                <i
-                  class="fas fa-envelope"
-                ></i>
-              </div>
-              <div>
-                <h3
-                  data-en="Email"
-                  data-ar="البريد الإلكتروني"
-                >
-                  Email
-                </h3>
-                <p>
-                  info@reset-training.com
-                </p>
-              </div>
-            </div>
-            <div
-              class="contact-item"
-            >
-              <div
-                class="contact-icon"
-              >
-                <i
-                  class="fas fa-phone"
-                ></i>
-              </div>
-              <div>
-                <h3
-                  data-en="Phone"
-                  data-ar="الهاتف"
-                >
-                  Phone
-                </h3>
-                <p>
-                  01091730069
-                </p>
-              </div>
-            </div>
-            <div
-              class="contact-item"
-            >
-              <div
-                class="contact-icon"
-              >
-                <i
-                  class="fas fa-map-marker-alt"
-                ></i>
-              </div>
-              <div>
-                <h3
-                  data-en="Location"
-                  data-ar="الموقع"
-                >
-                  Location
-                </h3>
-                <p
-                  data-en="Egypt"
-                  data-ar="جمهورية مصر العربية"
-                >
-                  Egypt
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <form
-            class="contact-form"
-            id="contactForm"
-          >
-            <div
-              class="form-group"
-            >
-              <input
-                type="text"
-                id="name"
-                required
-                placeholder=" "
-              />
-              <label
-                for="name"
-                data-en="Your Name"
-                data-ar="اسمك"
-                >Your
-                Name</label
-              >
-            </div>
-            <div
-              class="form-group"
-            >
-              <input
-                type="email"
-                id="email"
-                required
-                placeholder=" "
-              />
-              <label
-                for="email"
-                data-en="Your Email"
-                data-ar="بريدك الإلكتروني"
-                >Your
-                Email</label
-              >
-            </div>
-            <div
-              class="form-group"
-            >
-              <input
-                type="tel"
-                id="phone"
-                placeholder=" "
-              />
-              <label
-                for="phone"
-                data-en="Phone Number"
-                data-ar="رقم الهاتف"
-                >Phone
-                Number</label
-              >
-            </div>
-            <div
-              class="form-group"
-            >
-              <textarea
-                id="message"
-                rows="5"
-                required
-                placeholder=" "
-              ></textarea>
-              <label
-                for="message"
-                data-en="Your Message"
-                data-ar="رسالتك"
-                >Your
-                Message</label
-              >
-            </div>
-            <button
-              type="submit"
-              class="btn btn-primary"
-              data-en="Send Message"
-              data-ar="إرسال الرسالة"
-            >
-              Send
-              Message
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer
-      class="footer"
-    >
-      <div
-        class="container"
-      >
-        <div
-          class="footer-content"
-        >
-          <div
-            class="footer-logo"
-          >
-            <img
-              src="./images/logo.jpeg"
-              alt="RESET Logo"
-            />
-            <p
-              data-en="IT'S ALL ABOUT PEOPLE"
-              data-ar="كل شيء يتعلق بالأشخاص"
-            >
-              IT'S
-              ALL
-              ABOUT
-              PEOPLE
-            </p>
-          </div>
-          <div
-            class="footer-links"
-          >
-            <h4
-              data-en="Quick Links"
-              data-ar="روابط سريعة"
-            >
-              Quick
-              Links
-            </h4>
-            <ul>
-              <li>
-                <a
-                  href="#home"
-                  data-en="Home"
-                  data-ar="الرئيسية"
-                  >Home</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#mission"
-                  data-en="Mission"
-                  data-ar="المهمة"
-                  >Mission</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#solutions"
-                  data-en="Solutions"
-                  data-ar="الحلول"
-                  >Solutions</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#bootcamp"
-                  data-en="Bootcamp"
-                  data-ar="المعسكر"
-                  >Bootcamp</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div
-            class="footer-social"
-          >
-            <h4
-              data-en="Follow Us"
-              data-ar="تابعنا"
-            >
-              Follow
-              Us
-            </h4>
-            <div
-              class="social-icons"
-            >
-              <a
-                href="#"
-                aria-label="Facebook"
-                ><i
-                  class="fab fa-facebook-f"
-                ></i
-              ></a>
-              <a
-                href="#"
-                aria-label="Twitter"
-                ><i
-                  class="fab fa-twitter"
-                ></i
-              ></a>
-              <a
-                href="#"
-                aria-label="LinkedIn"
-                ><i
-                  class="fab fa-linkedin-in"
-                ></i
-              ></a>
-              <a
-                href="#"
-                aria-label="Instagram"
-                ><i
-                  class="fab fa-instagram"
-                ></i
-              ></a>
-            </div>
-          </div>
-        </div>
-        <div
-          class="footer-bottom"
-        >
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="RESET" class="footer-logo" />
           <p>
-            &copy;
-            2024
-            RESET.
-            <span
-              data-en="All rights reserved."
-              data-ar="جميع الحقوق محفوظة."
-              >All
-              rights
-              reserved.</span
-            >
+            It's all about people. A special system to reset the way you think,
+            lead and grow.
           </p>
         </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#story">Story</a>
+          <a href="#about">About</a>
+          <a href="#services">Programs</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <a href="mailto:Info@reset-eg.com"
+            ><i class="fa-solid fa-envelope"></i> Info@reset-eg.com</a
+          >
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/reset.egy?igsh=eHZydzl5aHBndHp2"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/company/resetbootcamp/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/share/1HjRJx9cQn/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span> RESET. All rights reserved. — It's all
+          about people.
+        </p>
       </div>
     </footer>
+
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"
+      ><i class="fa-solid fa-arrow-up"></i
+    ></a>
 
     <script src="js/main.js"></script>
   </body>
